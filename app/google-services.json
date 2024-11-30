@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "570345936296",
+    "project_id": "booking-app-cea5b",
+    "storage_bucket": "booking-app-cea5b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:570345936296:android:c5428b529aaff7c318f99d",
+        "android_client_info": {
+          "package_name": "com.example.bookingsystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCd-XmyQCPPiJCEZpaO_oYxC8dxAGuJEiM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
