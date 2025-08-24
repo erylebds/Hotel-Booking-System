@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/white"
+    app:contentPadding="5dp">
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/imageDisplay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/sample_room"
+        app:shapeAppearanceOverlay="@style/circle"
+        android:scaleType="fitCenter"
+        android:adjustViewBounds="true" >
+    </com.google.android.material.imageview.ShapeableImageView>
+
+    <TextView
+        android:id="@+id/room"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start|bottom"
+        android:paddingLeft="15dp"
+        android:paddingBottom="15dp"
+        android:src="@drawable/sample_room"
+        android:text="Room Name"
+        android:textColor="@color/white"
+        android:textSize="20dp" />
+
+</androidx.cardview.widget.CardView>

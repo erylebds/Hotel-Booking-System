@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:cardCornerRadius="3dp"
+    app:cardElevation="2dp"
+    app:contentPadding="5dp"
+    android:layout_margin="5dp">
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="6dp">
+
+        <!-- Room Image -->
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/roomImage"
+            android:layout_width="120dp"
+            android:layout_height="80dp"
+            android:layout_gravity="start"
+            android:adjustViewBounds="true"
+            android:scaleType="fitCenter"
+            android:src="@drawable/sample_room"
+            app:shapeAppearanceOverlay="@style/circle" />
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_gravity="center">
+
+            <!-- Room Title -->
+            <TextView
+                android:id="@+id/roomTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Room Title"
+                android:textColor="@color/black"
+                android:textSize="15sp" />
+
+            <!-- Room Price -->
+            <TextView
+                android:id="@+id/roomPrice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="₱1,500"
+                android:textColor="@color/black"
+                android:textSize="10sp" />
+
+            <!-- Room Locations -->
+            <TextView
+                android:id="@+id/roomLocation"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Room Location"
+                android:textColor="@color/black"
+                android:textSize="10sp" />
+
+            <!-- Room Details -->
+            <TextView
+                android:id="@+id/roomDetails"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lorem ipsum dolor sit amet, consectetur."
+                android:textColor="@color/black"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/edit"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:background="@drawable/edit"
+        android:layout_gravity="end" />
+
+    <ImageView
+        android:id="@+id/delete"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_gravity="bottom|end"
+        android:background="@drawable/delete" />
+
+</androidx.cardview.widget.CardView>

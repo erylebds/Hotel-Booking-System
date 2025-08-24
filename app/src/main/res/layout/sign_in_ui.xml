@@ -6,19 +6,20 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/white"
-    tools:context=".SignInPage">
+    tools:context=".startApp.SignInPage">
 
     <!-- Log In Input Container -->
     <RelativeLayout
+        android:id="@+id/logInCredentialsLayout"
         android:layout_width="324dp"
         android:layout_height="370dp"
         android:background="@drawable/border"
+        android:layout_gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.494"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.600">
+        app:layout_constraintVertical_bias="0.55">
 
         <!-- Email Input -->
         <EditText
@@ -135,23 +136,24 @@
         android:layout_width="wrap_content"
         android:layout_height="20dp"
         android:text="New User? Sign Up"
+        app:layout_constraintTop_toBottomOf="@+id/logInCredentialsLayout"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.490"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.936" />
+        android:layout_gravity="center"
+        app:layout_constraintVertical_bias="0.8" />
 
     <!-- App Logo -->
     <ImageView
+        android:id="@+id/logo"
         android:layout_width="180dp"
         android:layout_height="150dp"
         android:background="@drawable/logo"
-        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/logInCredentialsLayout"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.480"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.18"/>
+        app:layout_constraintVertical_bias="0.8"/>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
